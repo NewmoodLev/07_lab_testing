@@ -1,0 +1,25 @@
+// thaiDate.test.js
+
+const { formatThaiDate } = require('./thaiDate');
+
+test('normal date 2026-02-17', () => {
+    expect(formatThaiDate('2026-02-17')).toBe('17 กุมภาพันธ์ พ.ศ. 2569');
+});
+
+test('january first', () => {
+    expect(formatThaiDate('2026-01-01')).toBe('1 มกราคม พ.ศ. 2569');
+});
+
+test('december', () => {
+    // YOUR CODE HERE
+});
+
+test('invalid format should throw', () => {
+    expect(() => formatThaiDate('17/02/2026')).toThrow();
+});
+
+test('invalid month should throw', () => {
+    expect(() => formatThaiDate('2026-13-01')).toThrow('Invalid month');
+});
+
+// เพิ่ม test อีก...
